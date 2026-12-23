@@ -56,7 +56,7 @@ redirect_from:
 # 📄 Publications 
   <a href="https://scholar.google.com/citations?user=AsSLgc8AAAAJ&hl=zh-CN">
     <img
-      src="https://img.shields.io/badge/Google%20Scholar-Citations%3A%20123-4285F4?logo=googlescholar&logoColor=white"
+      src="https://img.shields.io/badge/Google%20Scholar-Citations%3A%20327-4285F4?logo=googlescholar&logoColor=white"
       alt="Google Scholar citations: 327"
     >
   </a>
